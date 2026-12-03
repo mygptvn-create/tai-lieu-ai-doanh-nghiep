@@ -6,10 +6,24 @@ Kho này tập hợp tài liệu mở do đội ngũ [MyGPT](https://mygpt.vn) b
 
 | Tài liệu | Mô tả |
 |---|---|
+| [10-cau-hoi-truoc-khi-lam-ai.md](10-cau-hoi-truoc-khi-lam-ai.md) | 10 câu cho người quyết định, trả lời được là đủ nền để bắt đầu |
+| [mau-de-xuat-poc.md](mau-de-xuat-poc.md) | Mẫu đề xuất thử nghiệm AI, điền vào chỗ trống |
+| [cau-hoi-danh-gia-du-lieu.md](cau-hoi-danh-gia-du-lieu.md) | 16 câu đánh giá dữ liệu trước khi làm chatbot hoặc RAG |
+| [mau-bo-test-chatbot.csv](mau-bo-test-chatbot.csv) | Mẫu bảng câu hỏi kiểm thử, mở được bằng Excel |
+| [mau-bao-cao-hang-thang.md](mau-bao-cao-hang-thang.md) | Mẫu báo cáo vận hành một trang |
 | [GLOSSARY.md](GLOSSARY.md) | Bảng 94 thuật ngữ AI, có tên tiếng Anh và giải thích ngắn |
 | [checklist-poc-ai.docx](checklist-poc-ai.docx) | Checklist thử nghiệm AI (PoC) trước khi triển khai |
 | [checklist-agent-production.docx](checklist-agent-production.docx) | Checklist đưa AI Agent vào vận hành thật |
 | [tieu-chi-danh-gia-nha-cung-cap-ai.docx](tieu-chi-danh-gia-nha-cung-cap-ai.docx) | Tiêu chí đánh giá nhà cung cấp giải pháp AI |
+
+## Bắt đầu từ đâu
+
+| Bạn là | Nên đọc trước |
+|---|---|
+| Giám đốc, người quyết định | [10 câu hỏi trước khi làm AI](10-cau-hoi-truoc-khi-lam-ai.md), sau đó [mẫu đề xuất PoC](mau-de-xuat-poc.md) |
+| Trưởng bộ phận có dữ liệu | [Câu hỏi đánh giá dữ liệu](cau-hoi-danh-gia-du-lieu.md) và [mẫu bộ câu hỏi kiểm thử](mau-bo-test-chatbot.csv) |
+| Người phụ trách vận hành | [Mẫu báo cáo hằng tháng](mau-bao-cao-hang-thang.md) và [checklist đưa AI Agent vào vận hành](checklist-agent-production.docx) |
+| Người chọn nhà cung cấp | [Tiêu chí đánh giá nhà cung cấp](tieu-chi-danh-gia-nha-cung-cap-ai.docx) |
 
 ## Đọc thêm trên website
 

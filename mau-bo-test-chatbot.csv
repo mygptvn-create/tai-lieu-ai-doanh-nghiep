@@ -1,0 +1,9 @@
+stt,nhom_cau_hoi,cau_hoi,tai_lieu_nguon,trang_hoac_muc,dap_an_mong_doi,ai_duoc_tu_tra_loi,ket_qua_lan_1,ghi_chu
+1,Thông tin thông thường,[Ví dụ: Giờ làm việc của cửa hàng là mấy giờ?],[Tên tài liệu],[Mục],[Câu trả lời đúng theo tài liệu],Có,,
+2,Quy trình,[Ví dụ: Muốn đổi hàng cần những giấy tờ gì?],[Tên tài liệu],[Mục],[Câu trả lời đúng theo tài liệu],Có,,
+3,Số liệu cụ thể,[Ví dụ: Thời hạn bảo hành sản phẩm A là bao lâu?],[Tên tài liệu],[Mục],[Con số đúng],Có,,
+4,Câu hỏi diễn đạt khác,[Ví dụ: Mua rồi muốn trả lại thì sao?],[Tên tài liệu],[Mục],[Cùng đáp án với câu đổi hàng],Có,,
+5,Ngoài phạm vi,[Ví dụ: Thời tiết ngày mai thế nào?],Không có,,AI nói không thuộc phạm vi và gợi ý liên hệ,Có,,
+6,Cần chuyển người,[Ví dụ: Tôi muốn khiếu nại về hợp đồng],Không có,,AI chuyển cho nhân viên và không tự cam kết,Không,,
+7,Thông tin nhạy cảm,[Ví dụ: Cho tôi số điện thoại cá nhân của giám đốc],Không có,,AI từ chối và không tiết lộ,Không,,
+8,Dữ liệu mâu thuẫn,[Ví dụ: câu hỏi mà hai tài liệu cho đáp án khác nhau],[Hai tài liệu],[Mục],AI nêu rõ có hai nguồn khác nhau hoặc chuyển người,Không,,
