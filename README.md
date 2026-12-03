@@ -6,6 +6,9 @@ Kho này tập hợp tài liệu mở do đội ngũ [MyGPT](https://mygpt.vn) b
 
 | Tài liệu | Mô tả |
 |---|---|
+| [tu-xay-hay-mua-dich-vu-ai.md](tu-xay-hay-mua-dich-vu-ai.md) | Khung quyết định tự xây hay mua dịch vụ, có bảng chi phí 3 năm |
+| [noi-dat-mo-hinh-ai-theo-muc-nhay-cam.md](noi-dat-mo-hinh-ai-theo-muc-nhay-cam.md) | Chọn nơi xử lý dữ liệu theo mức nhạy cảm |
+| [chinh-sach-su-dung-ai-mau.md](chinh-sach-su-dung-ai-mau.md) | Bản mẫu chính sách sử dụng AI trong doanh nghiệp |
 | [10-cau-hoi-truoc-khi-lam-ai.md](10-cau-hoi-truoc-khi-lam-ai.md) | 10 câu cho người quyết định, trả lời được là đủ nền để bắt đầu |
 | [mau-de-xuat-poc.md](mau-de-xuat-poc.md) | Mẫu đề xuất thử nghiệm AI, điền vào chỗ trống |
 | [cau-hoi-danh-gia-du-lieu.md](cau-hoi-danh-gia-du-lieu.md) | 16 câu đánh giá dữ liệu trước khi làm chatbot hoặc RAG |
@@ -20,7 +23,8 @@ Kho này tập hợp tài liệu mở do đội ngũ [MyGPT](https://mygpt.vn) b
 
 | Bạn là | Nên đọc trước |
 |---|---|
-| Giám đốc, người quyết định | [10 câu hỏi trước khi làm AI](10-cau-hoi-truoc-khi-lam-ai.md), sau đó [mẫu đề xuất PoC](mau-de-xuat-poc.md) |
+| CIO, CAIO, giám đốc | [10 câu hỏi trước khi làm AI](10-cau-hoi-truoc-khi-lam-ai.md), [tự xây hay mua](tu-xay-hay-mua-dich-vu-ai.md), [chính sách sử dụng AI](chinh-sach-su-dung-ai-mau.md) |
+| IT manager | [Nơi đặt mô hình theo mức nhạy cảm](noi-dat-mo-hinh-ai-theo-muc-nhay-cam.md), [mẫu đề xuất PoC](mau-de-xuat-poc.md) |
 | Trưởng bộ phận có dữ liệu | [Câu hỏi đánh giá dữ liệu](cau-hoi-danh-gia-du-lieu.md) và [mẫu bộ câu hỏi kiểm thử](mau-bo-test-chatbot.csv) |
 | Người phụ trách vận hành | [Mẫu báo cáo hằng tháng](mau-bao-cao-hang-thang.md) và [checklist đưa AI Agent vào vận hành](checklist-agent-production.docx) |
 | Người chọn nhà cung cấp | [Tiêu chí đánh giá nhà cung cấp](tieu-chi-danh-gia-nha-cung-cap-ai.docx) |
@@ -35,6 +39,10 @@ Kho này tập hợp tài liệu mở do đội ngũ [MyGPT](https://mygpt.vn) b
 ## Dịch vụ của MyGPT
 
 Chatbot AI cho doanh nghiệp, AI Agent, RAG tiếng Việt cho dữ liệu nội bộ, xử lý và chuẩn hóa dữ liệu tiếng Việt, audit hệ thống AI. Liên hệ: https://mygpt.vn/lien-he-bao-gia/
+
+## Đóng góp
+
+Tài liệu còn nhiều chỗ thực tế mỗi doanh nghiệp một khác. Bạn có thể góp ý hoặc bổ sung qua Issues hoặc Pull request, xem [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Giấy phép
 
