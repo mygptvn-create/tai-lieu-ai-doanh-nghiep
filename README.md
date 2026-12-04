@@ -14,6 +14,7 @@ Kho này tập hợp tài liệu mở do đội ngũ [MyGPT](https://mygpt.vn) b
 | [cau-hoi-danh-gia-du-lieu.md](cau-hoi-danh-gia-du-lieu.md) | 16 câu đánh giá dữ liệu trước khi làm chatbot hoặc RAG |
 | [mau-bo-test-chatbot.csv](mau-bo-test-chatbot.csv) | Mẫu bảng câu hỏi kiểm thử, mở được bằng Excel |
 | [mau-bao-cao-hang-thang.md](mau-bao-cao-hang-thang.md) | Mẫu báo cáo vận hành một trang |
+| [BAN-DO-KIEN-THUC.md](BAN-DO-KIEN-THUC.md) | Bản đồ kiến thức: câu hỏi của người ra quyết định và bài nên đọc trên website |
 | [GLOSSARY.md](GLOSSARY.md) | Bảng 94 thuật ngữ AI, có tên tiếng Anh và giải thích ngắn |
 | [checklist-poc-ai.docx](checklist-poc-ai.docx) | Checklist thử nghiệm AI (PoC) trước khi triển khai |
 | [checklist-agent-production.docx](checklist-agent-production.docx) | Checklist đưa AI Agent vào vận hành thật |
@@ -31,7 +32,7 @@ Kho này tập hợp tài liệu mở do đội ngũ [MyGPT](https://mygpt.vn) b
 
 ## Đọc thêm trên website
 
-- [Hướng dẫn kỹ thuật AI](https://mygpt.vn/huong-dan-prompt/): 170 bài từ nền tảng LLM, RAG, AI Agent đến bảo mật và tuân thủ
+- [Hướng dẫn kỹ thuật AI](https://mygpt.vn/huong-dan-ky-thuat-ai/): 170 bài trong 15 chuyên mục, từ nền tảng LLM, RAG, AI Agent đến bảo mật và tuân thủ
 - [Lộ trình đọc theo vai trò](https://mygpt.vn/lo-trinh-doc-huong-dan-ai/)
 - [Thuật ngữ AI trực tuyến](https://mygpt.vn/thuat-ngu-ai/)
 - [Tài liệu kỹ thuật tải về](https://mygpt.vn/tai-lieu-ky-thuat-ai/)
@@ -39,6 +40,10 @@ Kho này tập hợp tài liệu mở do đội ngũ [MyGPT](https://mygpt.vn) b
 ## Dịch vụ của MyGPT
 
 Chatbot AI cho doanh nghiệp, AI Agent, RAG tiếng Việt cho dữ liệu nội bộ, xử lý và chuẩn hóa dữ liệu tiếng Việt, audit hệ thống AI. Liên hệ: https://mygpt.vn/lien-he-bao-gia/
+
+## Cập nhật
+
+Thay đổi theo tháng được ghi trong [CHANGELOG.md](CHANGELOG.md). Tài liệu mang tính tham khảo kỹ thuật, không thay cho tư vấn pháp lý hoặc hợp đồng; mỗi doanh nghiệp cần điều chỉnh theo hoàn cảnh của mình.
 
 ## Đóng góp
 
